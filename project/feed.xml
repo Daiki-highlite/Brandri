@@ -6,7 +6,15 @@
     <atom:link href="https://brandri.jp/feed.xml" rel="self" type="application/rss+xml" />
     <description>ブランディングの知識と実務、最新ニュースの解説。Highlite Inc. が運営するブランディング・ナレッジメディア。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>応援は、好かれた結果ではなく、判断が見えた結果である</title>
+      <link>https://brandri.jp/news/n-20261210-1.html</link>
+      <guid isPermaLink="true">https://brandri.jp/news/n-20261210-1.html</guid>
+      <category>定義論</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description>応援されるブランドは、好感度の高さより先に、何を選び何を選ばないかが外から見えている。応援を集めたいなら、まず判断の基準を言葉にして開くことだ。</description>
+    </item>
     <item>
       <title>店舗網が広いブランドほど、一つの「体験の場」が全体の判断基準になる</title>
       <link>https://brandri.jp/news/n-20261207-1.html</link>
@@ -166,14 +174,6 @@
       <category>運用</category>
       <pubDate>Mon, 28 Sep 2026 00:00:00 GMT</pubDate>
       <description>300を超える商品を出しても、ブランドは散らからなかった。攻め続けられるかどうかは、何を変えないかを先に決めているかで分かれる。</description>
-    </item>
-    <item>
-      <title>AIが答えを出す時代、選ばれる理由は広告費では買えない</title>
-      <link>https://brandri.jp/news/n-20260924-1.html</link>
-      <guid isPermaLink="true">https://brandri.jp/news/n-20260924-1.html</guid>
-      <category>AI時代</category>
-      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
-      <description>広告費で劣るブランドがシェアで並ぶ。AIが情報を整理するほど、差は「なぜ好きでい続けるか」という体験の側に移る。</description>
     </item>
     <item>
       <title>AI時代のブランドデザインにはハーネス設計が必要不可欠</title>
