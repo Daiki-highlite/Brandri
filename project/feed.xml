@@ -6,7 +6,15 @@
     <atom:link href="https://brandri.jp/feed.xml" rel="self" type="application/rss+xml" />
     <description>ブランディングの知識と実務、最新ニュースの解説。Highlite Inc. が運営するブランディング・ナレッジメディア。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>いい理念がある会社ほど、伝わる形にする楽しみが残っている</title>
+      <link>https://brandri.jp/news/n-20261228-1.html</link>
+      <guid isPermaLink="true">https://brandri.jp/news/n-20261228-1.html</guid>
+      <category>経営</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>理念はあるのに、伝わっていない。ジンズは短いビジョンと行動規範を、商品やサービスにつなげてきた。理念を日々の判断に使える形へ移す手順を考える。</description>
+    </item>
     <item>
       <title>守るものが決まっている会社ほど、思いきって変えられる</title>
       <link>https://brandri.jp/news/n-20261224-1.html</link>
@@ -166,14 +174,6 @@
       <category>AI時代</category>
       <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
       <description>AIで施策の量と速さは誰でも手に入る。差が残るのは、変えない判断を言葉で持っているかどうか。手段の更新より先に、守る軸を決めた企業が速さを味方にできる。</description>
-    </item>
-    <item>
-      <title>ブランドの強さは、思い出される「場面」の数で測れる</title>
-      <link>https://brandri.jp/news/n-20261005-1.html</link>
-      <guid isPermaLink="true">https://brandri.jp/news/n-20261005-1.html</guid>
-      <category>計測</category>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-      <description>同じ棚に並ぶブランドでも、思い出される場面は違う。想起の文脈を言葉にできた企業は、広告より先に「どの場面を取りにいくか」を判断できる。</description>
     </item>
     <item>
       <title>AI時代のブランドデザインにはハーネス設計が必要不可欠</title>
